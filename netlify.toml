@@ -1,0 +1,16 @@
+# Forex Intelligence — Netlify deployment config.
+# Supabase and OANDA are external services configured via environment variables
+# in the Netlify UI — never committed.
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+[build.environment]
+  NODE_VERSION = "20"
+  # NEXT_PUBLIC_* values are inlined into the client bundle and are NOT secrets.
+  # Real secrets (SUPABASE_SERVICE_ROLE_KEY, TOKEN_ENC_KEY, CRON_SECRET,
+  # OANDA_API_TOKEN, …) stay scanned.
+  SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_ANON_KEY,NEXT_PUBLIC_APP_URL"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
