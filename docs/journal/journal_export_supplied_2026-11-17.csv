@@ -1,0 +1,182 @@
+## Sheet name: Journal
+,,,,,,Trade Journal
+,Position Sizing,,,,,Date,Followed Rules,Trading Window,Time,Emotion,Direction Of Market on 15 Min Chart,Pullback?,Confirmation?,SL + TP?,Risk Tolerance,Enter Price,Close Price,Net,Profitable,Trade Executed,Sized Correctly?,Stop placed beyond structure?,Waited for candle close?,Traded only during my window?,Accept outcome without interference?,How long did it ride in profit,Demo/Live?,Lesson Learned,Notes
+,Account Balance,$100.00,,,,02/09/2025,FALSE,3-4 AM,,Anxious,Long,TRUE,TRUE,FALSE,0.02,1.18596,1.1942,0.00824,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,,Not Entered,,awnted to trade but looks like it went the other way while entering this journal entry
+,Max Loss Per Trade,0.25,,,,02/10/2025,FALSE,3-4 AM,,Unsure,Long,FALSE,FALSE,FALSE,0.02,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,Max Loss Per Trader ,,,,,02/16/2026,TRUE,3-4 AM,3:27 AM,Hopeful,Short,TRUE,TRUE,TRUE,0.02,1.18633,1.1858,-0.00053,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,,Demo,,I did not do the correct risk tolerance of 0.02 i did the risk tolerance of 1R. I risked the same amount of pips that was my stop loss i put as my take profit. i guess the lot size was bigger than the amount i should have risked potentially because it was 53 pips. the 1R was just the amount of risk not lot size
+,Margin Access,,,,,02/17/2026,TRUE,3-4 AM,3:31 AM,Positive,Short,TRUE,TRUE,TRUE,0.02,1.18436,1.18433,-0.00003,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,,Demo,,I followed the rules and plan. I flet positive about it. I waited for the pull back and then the confirmation on the 5 minute chart. I wanted to do another trade but I know I should no be over trading. I wonder if I should have let my profit run but I am glad I am sticking to the plan. 
+,Capital Access,,,,,02/18/2026,FALSE,3-4 AM,3:17 AM,Nervous,Short,TRUE,TRUE,TRUE,0.02,1.18386,1.8403,0.65644,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,,Demo,,"I woke up early and saw the set up. I waited for the confirmation. I drew my lines. I am concenred that my stop and take profit were a bit too large around 70 pips. and i wonder if that is larger than the lot size tolerance. for that reason i will not check the followed rules because i think 70 pips is not following my rules. i will try to make sure that i confirm the lot size before i take a trade. i am going to make an ""everything I should do before look to place a trade"" document to read each morning."
+,Currency Pair,,,,,02/19/2026,TRUE,3-4 AM,,Regretful,,FALSE,FALSE,FALSE,0.02,,,0,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,,,,I didnt have much time to look for my set up but i had about 7 minutes. i did not see a set up so i did not take any trade
+,Entry Price,,,,,02/20/2026,TRUE,6-7 AM,,Calm,,FALSE,FALSE,FALSE,0.02,,,0,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,,,,i looked on two different 2 frames to see if i saw a setu p but the ema was crossing itself on the 5 minute so i did not take a trade
+,Side ,,,,,02/23/2026,FALSE,2-3 AM,3:33 AM,calm,Long,FALSE,FALSE,FALSE,0.02,,,0,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,,,,The 20 ema is crossing the 200 ema so the market it is in a transition at this time. i am not going to trade for now because i do not want to force a trade. 
+,Stop Loss,,,,,02/24/2026,FALSE,3-4 AM,3:27 AM,Calm,Short,FALSE,FALSE,FALSE,0.02,,,0,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,,,,Again no trade. the 20 ema is crossing the 200 ema on the 5 minute. on the 15 minute though it does look like it is down trending. i can check later to see if there is a difference. 
+,Loss In Pips,,,,,02/25/2026,FALSE,3-4 AM,3:00 AM,Disapointed,Long,FALSE,FALSE,FALSE,0.02,,,0,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,,,,Again no trade. i checked at 3 am and again at 3:15am . no trade. the 100 ema was crossing the 200 ema on the 15 minute. the 20 ema was above the 200 ema on the 15 minute. on the 5 minute. the 20 ema was about to cross the 200 ema at both 3 am and 3:15 am. so for now i am not trading. checked at 3:30 am an no trade
+,Calculated Lots,,,,,02/26/2026,FALSE,3-4 AM,3:03 AM,Calm,Long,FALSE,FALSE,FALSE,0.02,,,0,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,,,,50 ema is above the 200 on the 15 but below on the 5 min so noi trade. at 3:20 the ema indicators are still the same. market is transitioning so no trade. third check at 3:34 am and still the same market transition. 50 is over the 200 on 15 minute and below it on the 5 minute. it looks like the trend on the 15 minute is going to be changing from long to short on the 15 minute but as of now there is no trade.
+,Lots Used,,,,,03/02/2026,FALSE,3-4 AM,3:27 AM,Calm,Short,TRUE,TRUE,TRUE,0.05 pips,1.17402,1.17399,-0.00003,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,TRUE,42 pips,,,5o ema is below 200 on both time charts. i got confused because on the first time i looked at it i didnt understand it it showed 2o ema was cossing the 50 on the 5 minute but not anymore when i switched to gpbusd then swiched back. i waited for the pull back. i see the pullback candle close but the very next candle started going back long. the trend was short on the 15 minute. i see the 20 ema now about to touch the 50 ema. i havent slept too much so that might be ffecting my mood but i feel very calm. executed trade with stop loss of 5 pips and win ws 3 pips. i accdently didnt put5 pips althought i did concsiously try to put the same 1:1 risk i put the take loss as a lower rate which actually was a mistake i can learn from. i did recognize i felt ego inflation from this trade ending positive. i saw it could have d from 1.17402 to 1.17360 which would have been 42 pips. i am curious about a larger risk amount but i understand for my trading for this conservative account i wnat to trade like a turlte like the turtle traders will eventually. . 
+,Contract Value,,,,,03/03/2026,FALSE,3-4 AM,3:10 AM,usure,Short,TRUE,TRUE,FALSE,0.02,1.16019,1.15865,-0.00154,TRUE,TRUE,FALSE,TRUE,TRUE,TRUE,FALSE,,,,20 and 50 ema well below 200 ema on both 15 minute and 5 minute charts. there is no set u pat 3:11 am so i will wait to see a pullback.  at 3:34 am i took a trade and it was at  the pip stop loss was 79 away and so i made the take profit at 79 away. i hthink i did it correct but then i get confused on lot sizes. yesterdy it was too small and now i think i may habe done it too big. i made a line at the top of the confirming candle not the top of the pullback candle. should the top / stop loss be the wick of the pull back candle or the wick of the confirming candle when shorting? . I FELT UNSURE when i enterd the trade. my girlfriend was upset about something but then no longer was upset. so i was slightly distracted. i did pake a profit of 0.00154. i shorted it at 1.16019 and it went down to 1.15865 i manually closed the trade. I closed the trade manually which I think was a mistake. My own psychology stopped me out more than anything. I should have just let my own system handle it and I just see the results ? Or  did I make a mistake and how to have it to not let it become a habit?. it went down all the way to 1.15317 as the bottom wick and the furthest down red candle at: 1.15830. then immediately  bounced up higher than i started  bounced back up to 1.16149 so you can do the math and see the net profit as well as how far did it ride in my direction again to simulate using a trailigng stop is my purpose for tracking that. 
+,Pip Value,,,,,03/04/2026,TRUE,,3:10 AM,Tired,,FALSE,FALSE,FALSE,0.02,1.16019,1.15316,-0.00703,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,,,,I woke up very tired and I did not take a trade nor did i open my charts
+,Pip Value (Base Curr),,,,,03/05/2026,TRUE,,3:10 AM,Tired,,FALSE,FALSE,FALSE,0.02,,,0,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,,,,I woke up very tired and I did not take a trade nor did i open my charts
+,Margin requirement,,,,,03/09/2026,FALSE,,3:31 AM,Awake,Short,TRUE,FALSE,TRUE,0.0006,1.15469,1.15476,0.00007,FALSE,TRUE,FALSE,TRUE,FALSE,TRUE,TRUE,,Demo,,I woke up and saw that the trend and enty where in line with ema. i didnt do anything buecause i didnt see the set up yet at 3:10 am. i waited to 3:30 am and saw a set up. tt was going up and up.which to me was a pull back because it was supposed to be going down due to the 15 minute and 5 minute trends. then i saw a red bar form and i waited for it to close. i think that was the pullback so i opened my trade when i saw the red candle stick close. the thing in the next one it ended up going stratight back up. should i have waited for the next bar to close as the confirmation after the pull back? the pull back to me was the candle stick being pushed back up to the 200 ema. not all the way but back in the direction of the 200 ema. so that is why i bought after the first red candlestick. i think i should have waited for the second to close as red confirming the movement. IT ALMOST felt like a bear trap. the other thing i was concerned about was that i didnt enter my stop loss and take profit correctly. i drew my line above the pull back top which was 7 pips away. i saw tht i needed to have a 7 pip take profit. when i entered the trade there was a slight spread in metra trader 5 cmopared to trading view and when i entered my take profit it immediately put me out of the trade. see i had accidently entered the trade with a stop loss but no take profit. so i went to modify the trade and it immediately took me out when i put the stop loss in. i entered at 1.15469. my stop loss was at 1.15555 and my take profit was at 1.15476. did i do the math right?
+,Max Loss Per Trade ($),,,,,03/10/2026,FALSE,3-4 AM,3:13 AM,Well rested,Long,TRUE,TRUE,FALSE,0.02,1.16485,1.16541,0.00056,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,1.16569 (28 pips),Demo,,"I hesitated to execute because i say the pull back and i set my stop loss above it. then i saw my confirmation close as well. this trade was long due to the trend on the 15 minute and the 5 minute emas also lining up. the pull back happened and when the next candle openeded i hesitated to enter because i kept see it go up and down and i wasnt sure to enter the trade. i walked away and by the time i came back 10 miuntes liater the price had already moved in my favor over 45 pips. i know that i wouldnt have taken all 45 but my stop loss was 6 pips awyso i would have atleast benefited the 6 pps. how can i not hesitate like that to enter when i see the trend, the pull back, and the confirmation? should i just enter the trade? i was concenred it would stop me out in the candle since it was fluctuating up and down between green and red. since this was a long position the red made me hesitate. "
+,,,,,,03/11/2026,FALSE,3-4 AM,,Tired,,FALSE,FALSE,FALSE,0.02,,,0,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,,,,I woke up very tired and I did not take a trade nor did i open my charts
+,,,,,,03/12/2026,FALSE,3-4 AM,3:22 AM,Well rested,Short,FALSE,FALSE,FALSE,0.02,,,0,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,,,,20 ema is crossing the 50 and 100 on the 5 minute hart so no entry for now
+,,,,,,03/16/2026,FALSE,,,busy,Short,FALSE,FALSE,FALSE,0.02,,,0,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,,,,"didnt see an exact trade, i saqw the 20 crossing the e50 and about to touch 200 ema on 5 minute but on 15 minute 200 is well above 20 and 50 ema"
+,,,,,,03/24/2026,FALSE,3-4 AM,3:30 AM,tired,,FALSE,FALSE,FALSE,0.02,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,,,,tired. opened charts and didn't see any confirmation because saw emas crossing eachother on the 15 minute and 5 minute
+,,All Trades,Long Trades,Short Trades,,03/25/2026,FALSE,3-4 AM,3:13 AM,tired,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,,,,a lil tired. emas are crossing on 15 the 20 and f50 are and onthe 5 miunte a few of them just crossed and are crossing again. no trade
+,Total PnL,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,Total Return,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,Average Return Per Trade,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,Total Number Of Trades,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,Win Ratio,#ERROR!,6,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+,,,,,,,FALSE,,,,,FALSE,FALSE,FALSE,,,,,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+
+## Sheet name: Why Have A Journal
+,"You need to keep a trading journal.
+
+Journaling?!?
+
+Isn’t that only for silly high school girls who write about their silly crushes on silly high school boys?
+
+Heck ya!
+
+Ok, not really… high school girls keep DIARIES.
+
+Boys also (we don’t discriminate).
+
+Forex Trading JournalForex traders keep trading JOURNALS.
+
+Two entirely different things! Get it right! Geez!
+
+Keeping a trading journal is actually a crucial task in any performance or goal-oriented endeavor. The key is to have some way to measure, track, and stay focused on improving your performance.
+
+World-class athletes do it to keep track of what helps them to be better, faster, and stronger on the field or court.
+
+Scientists do it in the process of finding their next greatest discovery. And forex traders do it to help get them duckets!
+What “getting them duckets” means in simple terms is to become disciplined, consistent, and most importantly, profitable.
+
+A disciplined trader is a profitable trader and keeping a trading journal is the first step to building your discipline.
+
+This might sound simple or easy but we assure you that to actually get started can be very difficult.
+In fact, many forex traders give up after a while and rely on the logs that the forex broker provides.
+
+The logs or transaction history from your forex broker gives information that is, at best, marginally useful as it doesn’t tell you much of WHY you entered and exited the trade.
+
+That information provides NO help to your next trade."
+
+,"Zero. Zilch. Nein. Nada.
+A trading journal isn’t just about writing in the prices of your entry and exit and the time you executed the trade.
+
+The trading journal is also about refining your methods and mastering your own psychology.
+
+To be even more specific, it is about your individual emotional psychology before, during, and after the trade.
+
+For example, your trading method says to buy USD/JPY.
+
+But your gut feeling tells you that the trade is NOT going to work…
+
+So you remind yourself, “I don’t think this trade is going to work. BUT I have to follow my trading plan so I’ll take it.”
+
+During the middle of your trade, the price comes 3 pips away from your stop loss and you’re thinking, “OMG. This trade isn’t looking so good. I knew it! Why didn’t I listen to myself? I’m such an idiot! I’m about to lose here! I’ll just exit now.”"
+
+,"You then decide to close your trade.
+
+A few moments later the price shoots to your original profit target. Had you stayed in the trade you would have made a gazillion pips!
+"
+
+,"This is why you should write a trading journal. This is a classic case that probably happens to too many traders.
+
+We fail to stay in the trade, we fail to trade the plan, and most importantly, we fail to distance our emotions from our trading!
+
+If you keep trading like that and you don’t keep a trading journal, the balance on your trading account will become a big fat ZERO before you realize what you’re doing wrong."
+
+## Sheet name: Trades
+Date Entered,Stock Ticker,Stock Price at Purchase,Shares,Market Value at Purchase,Trader,Current Market Value,Closing Date,Price at Sell,Close Market Value,Gross Profit,Is Option?,Option Type (Put/Call),Number of Contracts,Expiration Date,Notes,Purchase Price
+5/15/2025 8:11:41,TMO,460,500000,"230,000,000.00",Marcelo Bayon,"$197,850,000.00",12/27/2025,580.74,"$290,370,000.00","$60,370,000.00",TRUE,Call,5000,,"460 strike price. price of stock was 395.70 . 55.12 per contract . i purchased 5000 call option contracts. purchase price for me out of pocket : $275,600. market value 197,850,000. # of shares controlled : 500,000","$275,600.00"
+Date,Followed Rules,Trading Window,Time,Emotion,Direction Of Market on 15 Min Chart,Pullback?,Confirmation?,SL + TP?,Risk Tolerance,Enter Price,Close Price,Net,Profitable,Trade Executed,Sized Correctly?,Stop placed beyond structure?,Waited for candle close?,Traded only during my window?,Accept outcome without interference?,Demo/Live?,Lesson Learned
+
+## Sheet name: Monthly Report
+,MONTHLY REPORT
+
+,Year,2026,,Profit Goal Target,,,Results of Trades,,,Winnging Strategy
+,Month,February
+,Account,ALL
+
+,Account Starting Balance
+,Account Ending Balance
+,Net Deposit
+,Total Trade
+,Profit / Loss
+,Return %
+,Winning Rate
+,Total R Multiple,,,Profit / Loss by Trade ,,,% Gain / Loss,,,Strategy Performance (ROI)
+,Avg. Time in Trade (Hour-Minute)
+
+,Trade Side
+
+,Trade Performance,,,Cummulative P& L by trade,,,Profit / Loss by Currency Pair,,,Drawdown by trade
+
+## Sheet name: Annual Report
+,ANNUAL REPORT
+
+,Year,2026,,Profit Goal Target,,,Results of Trades,,,Winnging Strategy
+,Account,ALL
+
+,Account Starting Balance,,,Trade Side
+,Account Ending Balance
+,Net Deposit
+,Total Trade
+,Profit / Loss
+,Return %
+,Winning Rate
+,Total R Multiple,,,Profit / Loss by Trade ,,,% Gain / Loss,,,Strategy Performance (ROI)
+,Avg. Time in Trade (Hour-Minute)
+
+,ACCOUNT STATISTICS
+
+,Average Win,2300,,Cummulative P& L by trade,,,Profit / Loss by Currency Pair,,,Drawdown by trade
+,Average Loss,-104
+,Largest Win,54449
+,Largest Loss,-146.4
+,Max Drawdown,2.72%
+
+,MONTHLY TRADE STATISTICS
+
+,Month,Profit,R Multiple,Winning Trade,Losing Trade,B/E
+
+,January,"$1,234.00",0.16,7,1,1
+,February,$0.00,0.00,0,0,0
+,March,$0.00,0.00,0,0,0
+,April,$0.00,0.00,0,0,0
+,May,$0.00,0.00,0,0,0
+,June,$0.00,0.00,0,0,0
+,July,$0.00,0.00,0,0,0
+,August,$0.00,0.00,0,0,0
+,September,$0.00,0.00,0,0,0
+,December,$0.00,0.00,0,0,0
+,Total,"$1,234.00",0.00,0,0,0
+
+## Sheet name: Dictionary
+Years,Months,Accounts
+2026,February,Steady
+2027,March,Funded
+,April,Aggresive
+,May,Flip
+,June
+,July
+,August
+,September
+,December
+,January
